@@ -1,1 +1,1 @@
-Welcome to the couchInn wiki!
+# Bienvenido a la wiki de CouchInn
