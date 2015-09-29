@@ -1,4 +1,4 @@
-![Logo](http://s7.postimg.org/kcxtez66z/lizardslogo.png)
+![Logo](http://s8.postimg.org/xusv29jet/lizardslogo.png)
 
 **Nombre del grupo:** Lizards On Steroids
 
