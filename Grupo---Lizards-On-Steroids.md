@@ -2,7 +2,7 @@
 
 **Nombre del grupo:** Lizards On Steroids
 
-**Integrantes: ** 
+**Integrantes:**
 * Tomás Discoli
 * Cesar Adrián Reus
 * Marco Santarcángelo Zazzetta
