@@ -1,8 +1,8 @@
 # SRS
-{link de archivo}
+[Google Doc del SRS](https://docs.google.com/document/d/1k1yJry8GApsZKyEPPEBc16cdJW30pixZCG6A-jkrRF4/edit)
 
 # Entrevista
-{link de archivo}
+[Google Doc de la entrevista](https://docs.google.com/document/d/1FvpbY8iyUc3pVN-2_ofB04j3CLDnSVMs7pir2hMegSA/edit)
 
 # Cuestionario
-{link de archivo}
+[Google Doc del cuestionario](https://docs.google.com/document/d/1m4yKstCCF0qIKJ8eOrOS1Wgvs4AXnlSF1-B4uL-32hk/edit)
