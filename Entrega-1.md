@@ -1,5 +1,5 @@
 # SRS
-[Google Doc del SRS](https://docs.google.com/document/d/1k1yJry8GApsZKyEPPEBc16cdJW30pixZCG6A-jkrRF4/edit)
+[Google Doc del SRS](https://docs.google.com/document/d/1k1yJry8GApsZKyEPPEBc16cdJW30pixZCG6A-jkrRF4/edit?usp=sharing)
 
 # Entrevista
 [Google Doc de la entrevista](https://docs.google.com/document/d/1FvpbY8iyUc3pVN-2_ofB04j3CLDnSVMs7pir2hMegSA/edit?usp=sharing)
