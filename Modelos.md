@@ -1,25 +1,25 @@
 ## Tipos de Couch
-# Descripcion 
+### Descripcion 
 Tabla con los tipos de couch disponibles para ser asignados a un hospedaje.
-# Datos
+### Datos
 * ID
 * Nombre
-# Datos precargados
+### Datos precargados
 * Nombre=default
 
 
 ## Couch
-# Descripcion
+### Descripcion
 
-# Datos
+### Datos
 
 
 
 
 ## Usuario
-# Descripcion
+### Descripcion
 
-# Datos
+### Datos
 
 
 
