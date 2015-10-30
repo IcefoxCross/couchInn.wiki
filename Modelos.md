@@ -4,6 +4,7 @@ Tabla con los tipos de couch disponibles para ser asignados a un hospedaje.
 ### Datos
 * ID
 * Nombre
+
 ### Datos precargados
 * Nombre=default
 
