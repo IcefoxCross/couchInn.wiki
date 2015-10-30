@@ -6,12 +6,12 @@ Tabla con los tipos de couch disponibles para ser asignados a un hospedaje.
 * Nombre
 
 ### Datos precargados
-* Nombre=default
+* Nombre = default
 
 
 ## Couch
 ### Descripcion
-
+Tabla con los datos que contiene un couch.
 ### Datos
 
 
@@ -19,8 +19,10 @@ Tabla con los tipos de couch disponibles para ser asignados a un hospedaje.
 
 ## Usuario
 ### Descripcion
-
+Tabla con los datos que contiene un usario.
 ### Datos
-
-
+* Nomnre de usuario
+* Nombre
+* Apellido
+* mail
 
