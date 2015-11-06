@@ -14,6 +14,7 @@ Tabla con los tipos de couch disponibles para ser asignados a un hospedaje.
 Tabla con los datos que contiene un couch.
 ### Datos
 * Nombre
+* ID de tipo de couch
 * Usuario propietario
 * Descripcion
 * Franja horaria
@@ -21,16 +22,23 @@ Tabla con los datos que contiene un couch.
 * Imagen
 
 
+## Tipos de Usuario
+### Descripcion 
+Tabla con los tipos de usuarios disponibles.
+### Datos
+* ID
+* Nombre
+
 
 ## Usuario
 ### Descripcion
 Tabla con los datos que contiene un usario.
 ### Datos
 * Nombre de usuario
+* ID de tipo de usuario
 * Nombre
 * Apellido
 * Mail
-* Tipo de usuario
 
 ### Datos opcionales
 * Telefono
