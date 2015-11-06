@@ -22,14 +22,6 @@ Tabla con los datos que contiene un couch.
 * Imagen
 
 
-## Tipos de Usuario
-### Descripcion 
-Tabla con los tipos de usuarios disponibles.
-### Datos
-* ID
-* Nombre
-
-
 ## Usuario
 ### Descripcion
 Tabla con los datos que contiene un usario.
@@ -39,6 +31,8 @@ Tabla con los datos que contiene un usario.
 * Nombre
 * Apellido
 * Mail
+* Es administrador?
+* Es premium?
 
 ### Datos opcionales
 * Telefono
