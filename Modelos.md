@@ -2,7 +2,7 @@
 ### Descripcion 
 Tabla con los tipos de couch disponibles para ser asignados a un hospedaje.
 ### Datos
-* ID
+* ID **(IMPLICITO)**
 * Nombre
 
 ### Datos precargados
@@ -15,7 +15,7 @@ Tabla con los datos que contiene un couch.
 ### Datos
 * Nombre
 * ID de couchType
-* ID de User
+* ID de User **(IMPLICITO)**
 * Descripcion
 * Locación
 * Franja horaria
