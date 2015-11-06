@@ -30,6 +30,7 @@ Tabla con los datos que contiene un usario.
 * Nombre
 * Apellido
 * Mail
+* Contraseña
 * Es administrador?
 * Es premium?
 
