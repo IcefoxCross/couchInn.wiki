@@ -1,4 +1,4 @@
-## Tipos de Couch
+## CouchType
 ### Descripcion 
 Tabla con los tipos de couch disponibles para ser asignados a un hospedaje.
 ### Datos
@@ -14,20 +14,19 @@ Tabla con los tipos de couch disponibles para ser asignados a un hospedaje.
 Tabla con los datos que contiene un couch.
 ### Datos
 * Nombre
-* ID de tipo de couch
-* Usuario propietario
+* ID de couchType
+* ID de User
 * Descripcion
+* Locación
 * Franja horaria
 * Cantidad de huespedes
 * Imagen
 
 
-## Usuario
+## User
 ### Descripcion
 Tabla con los datos que contiene un usario.
 ### Datos
-* Nombre de usuario
-* ID de tipo de usuario
 * Nombre
 * Apellido
 * Mail
