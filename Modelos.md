@@ -26,10 +26,11 @@ Tabla con los datos que contiene un couch.
 ### Descripcion
 Tabla con los datos que contiene un usario.
 ### Datos
-* Nomnre de usuario
+* Nombre de usuario
 * Nombre
 * Apellido
-* mail
+* Mail
+* Tipo de usuario
 
 ### Datos opcionales
 * Telefono
