@@ -3,7 +3,7 @@
 Tabla con los tipos de couch disponibles para ser asignados a un hospedaje.
 ### Datos
 * ID **(IMPLICITO)**
-* Nombre
+* _name_ (Nombre)
 
 ### Datos precargados
 * Nombre = default
@@ -13,26 +13,27 @@ Tabla con los tipos de couch disponibles para ser asignados a un hospedaje.
 ### Descripcion
 Tabla con los datos que contiene un couch.
 ### Datos
-* Nombre
-* ID de couchType
+* _name_ (Nombre)
+* _couchTypeID_ (ID de couchType)
 * ID de User **(IMPLICITO)**
-* Descripcion
-* Locación
-* Franja horaria
-* Cantidad de huespedes
-* Imagen
+* _description_ (Descripcion)
+* _location_ (Locación)
+* _dateBegin_ (Franja horaria - Comienzo)
+* _dateEnd_ (Franja horaria - Fin)
+* _maxHosts_ (Cantidad de huespedes)
+* _image_ (Imagen)
 
 
 ## User
 ### Descripcion
 Tabla con los datos que contiene un usario.
 ### Datos
-* Nombre
-* Apellido
-* Mail
-* Contraseña
-* Es administrador?
-* Es premium?
+* _name_ (Nombre)
+* _lastName_ (Apellido)
+* _mail_ (Mail)
+* _password_ (Contraseña)
+* _admin_ (Es administrador?)
+* _premium_ (Es premium?)
 
 ### Datos opcionales
 * Telefono
